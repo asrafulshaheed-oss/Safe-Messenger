@@ -1,0 +1,11 @@
+# Local runtime data (identity keys, chat DB, TLS cert, downloads)
+.safe-menger/
+
+# Internal development / test workspace and progress notes
+.research/
+progress/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
