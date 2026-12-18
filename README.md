@@ -8,7 +8,7 @@ call signaling) is encrypted and authenticated inside the connection.
 
 ```
 safe-mesenger.py               main application (GUI + API + CLI + crypto + transfers)
-README2.md                     this guide
+README.md                     this guide
 dictation.py                   optional local dictation for voice messages
 dictaion.py                    alias shim for dictation.py
 mic.py                         optional local microphone recorder (CLI "record")
